@@ -18,4 +18,4 @@ this package uses `#include "ros/ros.h"` and `#include "std_msgs/String.h"` in c
 
 `target_link_libraries(talker ${catkin_LIBRARIES})`
 
-- updating cpp files requires to compile the package by running `catkin_make` or `catkin build`
+- any updating in cpp files requires to compile the package by running `catkin_make` or `catkin build`
