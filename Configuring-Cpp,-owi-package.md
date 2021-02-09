@@ -17,3 +17,5 @@ this package uses `#include "ros/ros.h"` and `#include "std_msgs/String.h"` in c
 `add_dependencies(talker ${${PROJECT_NAME}_EXPORTED_TARGETS} ${catkin_EXPORTED_TARGETS})`
 
 `target_link_libraries(talker ${catkin_LIBRARIES})`
+
+- updating the cpp file requires to compile the package by running `catkin_make` or `catkin build`
